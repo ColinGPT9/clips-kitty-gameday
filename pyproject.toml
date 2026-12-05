@@ -3,7 +3,7 @@ name = "clips-kitty-gameday"
 version = "0.1.0"
 description = "Turns a basketball game into vertical clips with Meta's models, and asks on your phone before posting."
 readme = "README.md"
-license = {text = "AGPL-3.0-or-later"}
+license = {text = "Apache-2.0"}
 requires-python = ">=3.11"
 dependencies = [
     "requests>=2.32",

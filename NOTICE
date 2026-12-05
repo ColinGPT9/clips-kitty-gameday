@@ -1,0 +1,43 @@
+Clips Kitty Game Day
+Copyright 2026 ColinGPT9
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not
+use this software except in compliance with the License. You may obtain a
+copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS, WITHOUT
+WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the
+License for the specific language governing permissions and limitations
+under the License.
+
+The full text is in LICENSE.
+
+
+-------------------------------------------------------------------------------
+Third-party components with their own licences
+-------------------------------------------------------------------------------
+
+Each keeps its own licence. No third-party code or model is copied into this
+repository.
+
+- FFmpeg (https://ffmpeg.org), run as a separate program, not linked.
+  Licensed under the LGPL-2.1-or-later or, for builds with GPL parts, the
+  GPL-2.0-or-later. Whichever build you install keeps its own licence.
+
+- Python packages from PyPI, listed in requirements.txt and
+  requirements-dev.txt, including Meta's meta-sam-parser. Each is under its
+  own licence.
+
+- Meta's models (Muse Voice Transcribe, Muse Spark and SAM 3.1) run on
+  Meta's servers through the Meta Model API, under Meta's terms. No model
+  weights are in this repository.
+
+- The demo footage in docs/media/demo.gif and the demo video: Navy vs Air
+  Force, 2024 Armed Forces Men's Basketball Championship, video by Justin
+  Fairley, 2D Audiovisual Squadron, on DVIDS
+  (https://www.dvidshub.net/video/939914). A U.S. government work, in the
+  public domain. The appearance of U.S. Department of War (DoW) visual
+  information does not imply or constitute DoW endorsement.

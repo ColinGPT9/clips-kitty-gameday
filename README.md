@@ -12,7 +12,7 @@ nothing goes out to Instagram or Facebook until you approve it on your phone.
   [What judges can do](docs/SUBMISSION.md#how-to-try-it)
 - **Built for the Meta Global AI Developer Hackathon**, Indie track,
   problem statement *Build for Your World*.
-- **Open source**, AGPL-3.0-or-later.
+- **Open source**, Apache-2.0.
 
 ## What existed before this event, and what was built during it
 
@@ -344,4 +344,4 @@ Championship.
 
 ## License
 
-AGPL-3.0-or-later. See [LICENSE](LICENSE).
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).

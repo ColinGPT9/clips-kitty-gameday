@@ -5,7 +5,7 @@ highlights that follow the ball, and nothing is posted until you approve it
 on your phone.
 
 **Repository:** https://github.com/ColinGPT9/clips-kitty-gameday (public,
-AGPL-3.0-or-later)
+Apache-2.0)
 
 **Demo video:** https://youtu.be/1_QXVlY6cqE (2:50)
 
